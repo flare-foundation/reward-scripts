@@ -1,0 +1,51 @@
+{
+  "recipients": [
+    {
+      "address": "0xC444092BEd36EC1328D9DaC3586841FEE07037A5",
+      "amount": "22188762647150222220"
+    },
+    {
+      "address": "0x254124867fE824BED6a3Dc3372e3eFA6D99191Ff",
+      "amount": "12480398964086745"
+    },
+    {
+      "address": "0xE6Aad8fC04490F49a38a3F864B15E6A0894207F7",
+      "amount": "53480480699498184757"
+    },
+    {
+      "address": "0x22ef210f5a86AE63b26766c99f736DD327fe6512",
+      "amount": "24952683234438713"
+    },
+    {
+      "address": "0x01945cedbB2D43a488Bb15af34dD2Dd07e7a9330",
+      "amount": "22188762647150222220"
+    },
+    {
+      "address": "0x734866ffd34D2D6B3E4F07D5C02B530BcfF4acE5",
+      "amount": "12480398964086745"
+    },
+    {
+      "address": "0x2Da5803D64a526a775c4B4B51C1c3DB90847b811",
+      "amount": "216684639668116443"
+    },
+    {
+      "address": "0xecBb3ed2C734532F9fC12f7fF4Ac81bCb86dAFA5",
+      "amount": "72130610975793930"
+    },
+    {
+      "address": "0x1D67CBef2E00D097523b7Ec963D20e3FEEf0EFd1",
+      "amount": "1803265274394848227"
+    }
+  ],
+  "configFileData": {
+    "BOOSTING_FACTOR": 5,
+    "VOTE_POWER_CAP_BIPS": 500,
+    "UPTIME_VOTING_PERIOD_LENGTH_SECONDS": 600,
+    "UPTIME_VOTING_THRESHOLD": 1,
+    "MIN_FOR_BEB_GWEI": "1500",
+    "REWARD_EPOCH": 6383,
+    "REWARD_AMOUNT_EPOCH_WEI": "100000000000000000000"
+  },
+  "stakingVotePowerBlock": 38553568,
+  "stakingVPBlockTimestamp": 1796304097
+}
