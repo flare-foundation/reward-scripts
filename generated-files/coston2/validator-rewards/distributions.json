@@ -5255,6 +5255,28 @@
         "0x5dc1e0fb815fa8dd6a441b156290638d511a9b207a7abbb774df9419f951b4ff"
       ],
       "timestamp": 1797297810746
+    },
+    {
+      "window": "6429-6432",
+      "distributionEpoch": 6432,
+      "addresses": [
+        "0x01945cedbB2D43a488Bb15af34dD2Dd07e7a9330",
+        "0x22ef210f5a86AE63b26766c99f736DD327fe6512",
+        "0x2Da5803D64a526a775c4B4B51C1c3DB90847b811",
+        "0xC444092BEd36EC1328D9DaC3586841FEE07037A5",
+        "0xE6Aad8fC04490F49a38a3F864B15E6A0894207F7"
+      ],
+      "rewardAmounts": [
+        "90481054952011127588",
+        "101691521820861400",
+        "887109867240626760",
+        "90481054952011127584",
+        "218049088706916256668"
+      ],
+      "txHashes": [
+        "0x90aed85591c7eaf0ce8faa1ff01dff438c671fc5d949d7ae453f58209dbd959a"
+      ],
+      "timestamp": 1797384210209
     }
   ]
 }
