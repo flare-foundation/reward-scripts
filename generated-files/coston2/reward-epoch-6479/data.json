@@ -1,0 +1,43 @@
+{
+  "recipients": [
+    {
+      "address": "0xC444092BEd36EC1328D9DaC3586841FEE07037A5",
+      "amount": "22173737660914269429"
+    },
+    {
+      "address": "0x29e7C0A3E93B9438C1cFB2C0a2c8e2e6A74C805a",
+      "amount": "1875377912366477512"
+    },
+    {
+      "address": "0xE6Aad8fC04490F49a38a3F864B15E6A0894207F7",
+      "amount": "53458454052627896386"
+    },
+    {
+      "address": "0x01945cedbB2D43a488Bb15af34dD2Dd07e7a9330",
+      "amount": "22175887786585812020"
+    },
+    {
+      "address": "0x2Da5803D64a526a775c4B4B51C1c3DB90847b811",
+      "amount": "216481069135611687"
+    },
+    {
+      "address": "0x58A78DB845a32cD3AFee0cE7484073Bf45A4e494",
+      "amount": "80710387326044790"
+    },
+    {
+      "address": "0xd9206Fb03cC7662016E32FBF055f1909BfaC386f",
+      "amount": "19351131043888176"
+    }
+  ],
+  "configFileData": {
+    "BOOSTING_FACTOR": 5,
+    "VOTE_POWER_CAP_BIPS": 500,
+    "UPTIME_VOTING_PERIOD_LENGTH_SECONDS": 600,
+    "UPTIME_VOTING_THRESHOLD": 1,
+    "MIN_FOR_BEB_GWEI": "1500",
+    "REWARD_EPOCH": 6479,
+    "REWARD_AMOUNT_EPOCH_WEI": "100000000000000000000"
+  },
+  "stakingVotePowerBlock": 39575830,
+  "stakingVPBlockTimestamp": 1798381612
+}
