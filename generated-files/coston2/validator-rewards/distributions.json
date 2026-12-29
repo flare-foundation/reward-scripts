@@ -5601,6 +5601,38 @@
         "0x2539599df4dbb56052961e9e2d3cb7b0a743b5011e7fbe69ddcde92ebd04320e"
       ],
       "timestamp": 1798421047336
+    },
+    {
+      "window": "6481-6484",
+      "distributionEpoch": 6484,
+      "addresses": [
+        "0x01945cedbB2D43a488Bb15af34dD2Dd07e7a9330",
+        "0x29e7C0A3E93B9438C1cFB2C0a2c8e2e6A74C805a",
+        "0x2Da5803D64a526a775c4B4B51C1c3DB90847b811",
+        "0x58A78DB845a32cD3AFee0cE7484073Bf45A4e494",
+        "0xC444092BEd36EC1328D9DaC3586841FEE07037A5",
+        "0xd9206Fb03cC7662016E32FBF055f1909BfaC386f",
+        "0xDe0886C7b21E2547a821A75E4500Cf3ef023C86e",
+        "0xE6Aad8fC04490F49a38a3F864B15E6A0894207F7",
+        "0xecBb3ed2C734532F9fC12f7fF4Ac81bCb86dAFA5",
+        "0xFB7af96a68eaEE4C88F677B91e31cDcc397dbf28"
+      ],
+      "rewardAmounts": [
+        "88544744992056197440",
+        "7486866492556668752",
+        "864233737689202644",
+        "322211267653317646",
+        "88536161280080649550",
+        "77253407779950380",
+        "287688631833319322",
+        "213589776359152940658",
+        "143692649682935234",
+        "147371181514818374"
+      ],
+      "txHashes": [
+        "0x2ade3a6bc13cbbc0babb1bc7086ec11fbaf992d17671f956ff40b0c8feaefbc6"
+      ],
+      "timestamp": 1798507440484
     }
   ]
 }
