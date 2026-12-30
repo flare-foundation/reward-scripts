@@ -1,0 +1,243 @@
+[
+  {
+    "nodeId": "NodeID-2mCUTA33bHU4vb8NQHE8QewftqC8p1fv8",
+    "bondingAddress": "costwo1v3g2cdpldrcegv3yusapumm4fwyej48a8jppcg",
+    "selfBond": "40000000000000000",
+    "ftsoAddress": "0x55FcF7806F556204141Fe90FBe9Ce6207D9c52AC",
+    "stakeEnd": 1808203477,
+    "pChainAddress": [
+      "costwo1v3g2cdpldrcegv3yusapumm4fwyej48a8jppcg"
+    ],
+    "fee": 100000,
+    "uptimeEligible": true,
+    "ftsoName": "",
+    "BEB": "40000000000000000",
+    "boostDelegations": "0",
+    "boost": "0",
+    "selfDelegations": "0",
+    "normalDelegations": "0",
+    "totalSelfBond": "40000000000000000",
+    "delegators": [],
+    "totalStakeAmount": "40000000000000000",
+    "cChainAddress": "0xC444092BEd36EC1328D9DaC3586841FEE07037A5",
+    "eligible": true,
+    "overboost": "0",
+    "rewardingWeight": "40000000000000000",
+    "cappedWeight": "6128000000000000",
+    "nodeRewardAmount": "11256091452935857073",
+    "validatorRewardAmount": "11256091452935857073"
+  },
+  {
+    "nodeId": "NodeID-87skCc745aTkJEtozqTJ2SBnZ8Vb8Ncbd",
+    "bondingAddress": "costwo1zul2j25tpffggl4dmf35u6a4tjxphf46x3ke82",
+    "selfBond": "40000000000000000",
+    "ftsoAddress": "0x07f5053C867AE107Db15A38Aa4421b2c24aC4e51",
+    "stakeEnd": 1806569305,
+    "pChainAddress": [
+      "costwo1zul2j25tpffggl4dmf35u6a4tjxphf46x3ke82"
+    ],
+    "fee": 100000,
+    "uptimeEligible": true,
+    "ftsoName": "",
+    "BEB": "40000000000000000",
+    "boostDelegations": "0",
+    "boost": "0",
+    "selfDelegations": "0",
+    "normalDelegations": "53074000000000",
+    "totalSelfBond": "40000000000000000",
+    "delegators": [
+      {
+        "pAddress": "costwo1a2cadqghu48hcl8265954hcs3a2htvfplfc4vc",
+        "cAddress": "0xFB7af96a68eaEE4C88F677B91e31cDcc397dbf28",
+        "amount": "53074000000000",
+        "delegatorRewardAmount": "26883260899790296"
+      }
+    ],
+    "totalStakeAmount": "40053074000000000",
+    "cChainAddress": "0xE6Aad8fC04490F49a38a3F864B15E6A0894207F7",
+    "eligible": true,
+    "overboost": "0",
+    "rewardingWeight": "40053074000000000",
+    "cappedWeight": "12272261873600000",
+    "nodeRewardAmount": "22542053195760370031",
+    "validatorRewardAmount": "22515169934860579735"
+  },
+  {
+    "nodeId": "NodeID-AKt7WaK6ozEy5K8azKNacZXLzxZ9xFgC7",
+    "bondingAddress": "costwo13gmymdkp3rd3xq7ykurzz2q2f4ey7apd88p0jt",
+    "selfBond": "40000000000000000",
+    "ftsoAddress": "0xE80c39Eae57c0359EE6c4086e2b22300353728e1",
+    "stakeEnd": 1807164588,
+    "pChainAddress": [
+      "costwo13gmymdkp3rd3xq7ykurzz2q2f4ey7apd88p0jt"
+    ],
+    "fee": 100000,
+    "uptimeEligible": true,
+    "ftsoName": "",
+    "BEB": "40000000000000000",
+    "boostDelegations": "0",
+    "boost": "0",
+    "selfDelegations": "0",
+    "normalDelegations": "0",
+    "totalSelfBond": "40000000000000000",
+    "delegators": [],
+    "totalStakeAmount": "40000000000000000",
+    "cChainAddress": "0x01945cedbB2D43a488Bb15af34dD2Dd07e7a9330",
+    "eligible": true,
+    "overboost": "0",
+    "rewardingWeight": "40000000000000000",
+    "cappedWeight": "6136000000000000",
+    "nodeRewardAmount": "11270786089297392135",
+    "validatorRewardAmount": "11270786089297392135"
+  },
+  {
+    "nodeId": "NodeID-BR9YCsrXGVsc8sUoraVrBkWemnPGRSqYZ",
+    "bondingAddress": "costwo1zul2j25tpffggl4dmf35u6a4tjxphf46x3ke82",
+    "selfBond": "5000000000000000",
+    "ftsoAddress": "0xb849b93B585eFfb7cE4B522Ff88d9b3B24955f24",
+    "stakeEnd": 1803301055,
+    "pChainAddress": [
+      "costwo1zul2j25tpffggl4dmf35u6a4tjxphf46x3ke82"
+    ],
+    "fee": 200000,
+    "uptimeEligible": true,
+    "ftsoName": "",
+    "BEB": "5000000000000000",
+    "boostDelegations": "0",
+    "boost": "0",
+    "selfDelegations": "0",
+    "normalDelegations": "357482969818759",
+    "totalSelfBond": "5000000000000000",
+    "delegators": [
+      {
+        "pAddress": "costwo1885kuazul8lavecuptw875xstqpd2alhpzu5jt",
+        "cAddress": "0xDe0886C7b21E2547a821A75E4500Cf3ef023C86e",
+        "amount": "50000000000000",
+        "delegatorRewardAmount": "73473181807675307"
+      },
+      {
+        "pAddress": "costwo1a2cadqghu48hcl8265954hcs3a2htvfplfc4vc",
+        "cAddress": "0xFB7af96a68eaEE4C88F677B91e31cDcc397dbf28",
+        "amount": "51280000000000",
+        "delegatorRewardAmount": "75354095261951795"
+      },
+      {
+        "pAddress": "costwo1l4vwd75q9guzs3v0mtjdjjufd8w85ne54kad6r",
+        "cAddress": "0x2Da5803D64a526a775c4B4B51C1c3DB90847b811",
+        "amount": "150202969818759",
+        "delegatorRewardAmount": "220717802190928940"
+      },
+      {
+        "pAddress": "costwo1pnc4q2jfyy9vxxqfn7kjc09x4c0z54gwt7rg0p",
+        "cAddress": "0x58A78DB845a32cD3AFee0cE7484073Bf45A4e494",
+        "amount": "56000000000000",
+        "delegatorRewardAmount": "82289963624596344"
+      },
+      {
+        "pAddress": "costwo1xmjszuzfnaz3wqd5vepyapxm2annvcj08uzsph",
+        "cAddress": "0xecBb3ed2C734532F9fC12f7fF4Ac81bCb86dAFA5",
+        "amount": "50000000000000",
+        "delegatorRewardAmount": "73473181807675308"
+      }
+    ],
+    "totalStakeAmount": "5357482969818759",
+    "cChainAddress": "0xE6Aad8fC04490F49a38a3F864B15E6A0894207F7",
+    "eligible": true,
+    "overboost": "0",
+    "rewardingWeight": "5357482969818759",
+    "cappedWeight": "5357482969818759",
+    "nodeRewardAmount": "9840783006825448025",
+    "validatorRewardAmount": "9315474782132620331"
+  },
+  {
+    "nodeId": "NodeID-CZYx3on11wwYXFoHwZtAQZT5unZ9JHMf6",
+    "bondingAddress": "costwo1v3g2cdpldrcegv3yusapumm4fwyej48a8jppcg",
+    "selfBond": "40000000000000000",
+    "ftsoAddress": "0xE80c39Eae57c0359EE6c4086e2b22300353728e1",
+    "stakeEnd": 1808378169,
+    "pChainAddress": [
+      "costwo1v3g2cdpldrcegv3yusapumm4fwyej48a8jppcg"
+    ],
+    "fee": 100000,
+    "uptimeEligible": true,
+    "ftsoName": "",
+    "BEB": "40000000000000000",
+    "boostDelegations": "0",
+    "boost": "0",
+    "selfDelegations": "0",
+    "normalDelegations": "0",
+    "totalSelfBond": "40000000000000000",
+    "delegators": [],
+    "totalStakeAmount": "40000000000000000",
+    "cChainAddress": "0xC444092BEd36EC1328D9DaC3586841FEE07037A5",
+    "eligible": true,
+    "overboost": "0",
+    "rewardingWeight": "40000000000000000",
+    "cappedWeight": "6136000000000000",
+    "nodeRewardAmount": "11270786089297392135",
+    "validatorRewardAmount": "11270786089297392135"
+  },
+  {
+    "nodeId": "NodeID-FQKTLuZHEsjCxPeFTFgsojsucmdyNDsz1",
+    "bondingAddress": "costwo13gmymdkp3rd3xq7ykurzz2q2f4ey7apd88p0jt",
+    "selfBond": "40000000000000000",
+    "ftsoAddress": "0x55FcF7806F556204141Fe90FBe9Ce6207D9c52AC",
+    "stakeEnd": 1807597554,
+    "pChainAddress": [
+      "costwo13gmymdkp3rd3xq7ykurzz2q2f4ey7apd88p0jt"
+    ],
+    "fee": 100000,
+    "uptimeEligible": true,
+    "ftsoName": "",
+    "BEB": "40000000000000000",
+    "boostDelegations": "0",
+    "boost": "0",
+    "selfDelegations": "0",
+    "normalDelegations": "77598994088500",
+    "totalSelfBond": "40000000000000000",
+    "delegators": [
+      {
+        "pAddress": "costwo1akfanpcqdtrj4nrs0x602s9qjmynf5vgrcjhpf",
+        "cAddress": "0xd9206Fb03cC7662016E32FBF055f1909BfaC386f",
+        "amount": "77598994088500",
+        "delegatorRewardAmount": "19652880917609661"
+      }
+    ],
+    "totalStakeAmount": "40077598994088500",
+    "cChainAddress": "0x01945cedbB2D43a488Bb15af34dD2Dd07e7a9330",
+    "eligible": true,
+    "overboost": "0",
+    "rewardingWeight": "40077598994088500",
+    "cappedWeight": "6139888165894358",
+    "nodeRewardAmount": "11277927987288756330",
+    "validatorRewardAmount": "11258275106371146669"
+  },
+  {
+    "nodeId": "NodeID-K6pAWivFKy38hCZSd4epCt7TW4fzXz7kP",
+    "bondingAddress": "costwo1zul2j25tpffggl4dmf35u6a4tjxphf46x3ke82",
+    "selfBond": "40000000000000000",
+    "ftsoAddress": "0xABaA1718C2d80fC037Bf66e3f66f0975D67431a9",
+    "stakeEnd": 1808808409,
+    "pChainAddress": [
+      "costwo1zul2j25tpffggl4dmf35u6a4tjxphf46x3ke82"
+    ],
+    "fee": 100000,
+    "uptimeEligible": true,
+    "ftsoName": "",
+    "BEB": "40000000000000000",
+    "boostDelegations": "0",
+    "boost": "0",
+    "selfDelegations": "0",
+    "normalDelegations": "0",
+    "totalSelfBond": "40000000000000000",
+    "delegators": [],
+    "totalStakeAmount": "40000000000000000",
+    "cChainAddress": "0xE6Aad8fC04490F49a38a3F864B15E6A0894207F7",
+    "eligible": true,
+    "overboost": "0",
+    "rewardingWeight": "40000000000000000",
+    "cappedWeight": "12272000000000000",
+    "nodeRewardAmount": "22541572178594784271",
+    "validatorRewardAmount": "22541572178594784271"
+  }
+]
